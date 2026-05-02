@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- Progress traceability defined: learner event model and milestone states are specified.
+- Keyboard-only accessibility defined: primary journeys and focus behavior are testable.
+- Grading transparency defined: rubric criteria and result-display policy are documented.
+- Branch delivery policy defined: branch-per-change with merge-commit integration is planned.
+- Outcome evidence defined: measurable learner outcomes and verification method are listed.
 
 ## Project Structure
 

@@ -90,6 +90,17 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+Constitution-aligned requirements checklist (mandatory for this repository):
+
+- **Progress Traceability**: Include at least one requirement defining persisted learner
+  progress events and query/reporting behavior.
+- **Keyboard Accessibility**: Include requirements for keyboard-only operation of all
+  primary user journeys and visible focus handling.
+- **Grading Documentation**: Include requirements that define rubric publication and
+  learner-facing result-display criteria.
+- **Branch Integration Policy**: Include an implementation assumption that changes are
+  delivered via branch isolation and merge commits.
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
